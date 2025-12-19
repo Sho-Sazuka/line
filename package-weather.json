@@ -1,0 +1,24 @@
+{
+  "name": "timetree-weather-updater",
+  "version": "1.0.0",
+  "description": "TimeTree予定に天気情報を自動追記するスクリプト",
+  "main": "timetree-weather-updater.js",
+  "scripts": {
+    "update-weather": "node timetree-weather-updater.js",
+    "update-weather:google": "node google-calendar-weather-updater.js"
+  },
+  "keywords": [
+    "timetree",
+    "weather",
+    "automation",
+    "calendar"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^128.0.0"
+  },
+  "devDependencies": {}
+}
+
+

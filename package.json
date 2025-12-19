@@ -1,0 +1,30 @@
+{
+  "name": "webrtc-peer-to-peer",
+  "version": "1.0.0",
+  "description": "WebRTCを使用したiPhone同士のピアツーピア通信アプリケーション",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:https": "node server-https.js",
+    "start:https:le": "node server-https-letsencrypt.js",
+    "dev": "node server.js",
+    "generate-cert": "node generate-cert.js",
+    "generate-cert:node": "node generate-cert-node.js",
+    "start:line-bot": "node line-bot-server.js"
+  },
+  "keywords": [
+    "webrtc",
+    "peer-to-peer",
+    "video-chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "selfsigned": "^2.1.1",
+    "express": "^4.19.2",
+    "openai": "^4.67.3"
+  },
+  "devDependencies": {}
+}
+
